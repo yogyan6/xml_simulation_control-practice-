@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 状态查询指令模板 -->
+<SimCommand>
+    <Header>
+        <CommandID>{command_id}</CommandID>
+        <CommandType>STATUS</CommandType>
+        <Timestamp>{timestamp}</Timestamp>
+        <SequenceNumber>{sequence}</SequenceNumber>
+        <Priority>{priority}</Priority>
+    </Header>
+    <Body>
+        <StatusQuery>
+            <QueryType>{query_type}</QueryType>
+            <TargetComponents>{target_components}</TargetComponents>
+        </StatusQuery>
+    </Body>
+    <Footer>
+        <Checksum>{checksum}</Checksum>
+        <SenderID>{sender_id}</SenderID>
+    </Footer>
+</SimCommand>

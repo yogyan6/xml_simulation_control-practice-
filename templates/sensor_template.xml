@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 传感器查询指令模板 -->
+<SimCommand>
+    <Header>
+        <CommandID>{command_id}</CommandID>
+        <CommandType>QUERY</CommandType>
+        <Timestamp>{timestamp}</Timestamp>
+        <SequenceNumber>{sequence}</SequenceNumber>
+        <Priority>{priority}</Priority>
+    </Header>
+    <Body>
+        <QueryTarget>
+            <SensorID>{sensor_id}</SensorID>
+            <SensorType>{sensor_type}</SensorType>
+            <DataType>{data_type}</DataType>
+        </QueryTarget>
+        <QueryParameters>
+            <TimeRange>
+                <StartTime>{start_time}</StartTime>
+                <EndTime>{end_time}</EndTime>
+            </TimeRange>
+            <SampleRate>{sample_rate}</SampleRate>
+        </QueryParameters>
+    </Body>
+    <Footer>
+        <Checksum>{checksum}</Checksum>
+        <SenderID>{sender_id}</SenderID>
+    </Footer>
+</SimCommand>

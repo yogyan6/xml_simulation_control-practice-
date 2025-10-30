@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 控制指令模板 -->
+<SimCommand>
+    <Header>
+        <CommandID>{command_id}</CommandID>
+        <CommandType>CONTROL</CommandType>
+        <Timestamp>{timestamp}</Timestamp>
+        <SequenceNumber>{sequence}</SequenceNumber>
+        <Priority>{priority}</Priority>
+    </Header>
+    <Body>
+        <TargetObject>
+            <ObjectID>{object_id}</ObjectID>
+            <ObjectType>{object_type}</ObjectType>
+        </TargetObject>
+        <Action>
+            <ActionType>{action_type}</ActionType>
+            <Parameters>
+                {parameters}
+            </Parameters>
+        </Action>
+    </Body>
+    <Footer>
+        <Checksum>{checksum}</Checksum>
+        <SenderID>{sender_id}</SenderID>
+    </Footer>
+</SimCommand>
